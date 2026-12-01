@@ -1,0 +1,62 @@
+{
+  "id": "P-0048",
+  "received": "2026-11-27",
+  "kind": "postcard",
+  "title": "Postcard of Piazza Medaglie d'Oro, Milan",
+  "alt": "Color photograph of a stone triumphal arch in a square, with a white apartment tower behind it on the left, a pale green apartment block on the right, and 1960s cars parked and moving in the foreground.",
+  "origin": {
+    "value": "Italy",
+    "status": "estimated",
+    "basis": "Italian stamps and an IT Postcrossing ID; the postmark town is not legible in the photo"
+  },
+  "date": {
+    "value": "1960s",
+    "status": "estimated",
+    "basis": "Deckle-edged glossy photo card; a Citroen Ami 6 (built 1961-1969) is in the scene. Mailed in 2026."
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"MILANO - Piazza Medaglie d'Oro\", repeated in English, French and German"
+    },
+    {
+      "label": "Stamps",
+      "value": "Italy: Guardia di Finanza 250th anniversary, 1774-2024 (2024); EUR 0.25 \"Peperone\", Dalla Terra Italiana series (2021)"
+    },
+    {
+      "label": "Cancel",
+      "value": "Machine cancel, wavy lines; dater partly legible"
+    },
+    {
+      "label": "Format",
+      "value": "Continental postcard, about 4 x 6 in, deckle edges",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Photochrome (color photograph), glossy"
+    },
+    {
+      "label": "Publisher",
+      "value": "GIESSE (\"Fotografia e ediz. riservata\"); printed by Stab. Grafico Cesare Capello"
+    },
+    {
+      "label": "Condition",
+      "value": "Light corner wear"
+    },
+    {
+      "label": "Language",
+      "value": "Italian, with English, French and German captions"
+    }
+  ],
+  "via": "Postcrossing",
+  "sender_note": null,
+  "tpa_note": "The arch in the square is Porta Romana (1596); the card's caption names only the square.",
+  "images": {
+    "front": "front.webp",
+    "front_w": 984,
+    "front_h": 658,
+    "back": null
+  }
+}

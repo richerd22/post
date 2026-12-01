@@ -1,0 +1,50 @@
+{
+  "id": "P-0046",
+  "received": "2026-11-21",
+  "kind": "ephemera",
+  "title": "USPS change-of-address advertising mailer",
+  "alt": "Photograph of a woman at a table reading a letter next to a laptop, beside text reading \"Make sure your mail moves with you!\", a bulleted list, a QR code and the United States Postal Service logo.",
+  "origin": {
+    "value": "United States",
+    "status": "estimated",
+    "basis": "Presorted First-Class permit mailing (USPS Permit No. G-10); no postmark"
+  },
+  "date": {
+    "value": "2026",
+    "status": "estimated",
+    "basis": "Received Nov 2026; bulk mailing, no printed date"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "\"Make sure your mail moves with you!\" ... \"Change your address online now at USPS.com/move\""
+    },
+    {
+      "label": "Cancel",
+      "value": "Uncanceled; printed permit indicium \"Presorted First Class Mail, US Postage PAID, USPS, Permit No. G-10\""
+    },
+    {
+      "label": "Format",
+      "value": "Self-mailer card, about 5 x 7 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset, color; \"Printed in USA MyMove, LLC\"; Sustainable Forestry Initiative certified sourcing mark"
+    },
+    {
+      "label": "Publisher",
+      "value": "United States Postal Service; printed by MyMove, LLC"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": "Junk mail from the post office, to a post office box, about moving your mail.",
+  "images": {
+    "front": "front.webp",
+    "front_w": 1136,
+    "front_h": 792,
+    "back": null
+  }
+}

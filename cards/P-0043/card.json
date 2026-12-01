@@ -1,0 +1,60 @@
+{
+  "id": "P-0043",
+  "received": "2026-11-20",
+  "kind": "postcard",
+  "title": "Australian maximum card, Skyhooks \"Horror Movie\" stamp",
+  "alt": "Orange card printed with an old wooden television set showing a red-tinted screaming face in static, with a matching Australian 45 cent stamp and a black first-day cancel of a singer at a microphone stand in the upper right.",
+  "origin": {
+    "value": "Alexandra Hills, Queensland, Australia"
+  },
+  "date": {
+    "value": "1998",
+    "status": "estimated",
+    "basis": "First day of issue cancel dated 26 May 1998 on the front; the card was mailed in 2026"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"Australian Rock'n'Roll: The Early Years\", \"'Horror Movie' (Skyhooks) 1974\"; \"Postage Pre-Paid Australia - For posting in Australia and delivery worldwide\""
+    },
+    {
+      "label": "Stamps",
+      "value": "Australia: 45c, \"Horror Movie\", Skyhooks 1974 (Australian Rock'n'Roll issue, 1998), on the front; pre-paid postage indicium on the back"
+    },
+    {
+      "label": "Cancel",
+      "value": "Pictorial first day of issue cancel, a singer at a microphone stand: \"First Day of Issue ... Victoria 3429, 26 May 1998\"; the town is partly covered by the stamp - postcode 3429 is Sunbury",
+      "status": "estimated",
+      "basis": "Town name partly hidden; Sunbury read from the postcode"
+    },
+    {
+      "label": "Format",
+      "value": "Pre-paid maximum card, about 4 x 6 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo; stamp and cancel matched to the card image"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset, color"
+    },
+    {
+      "label": "Publisher",
+      "value": "Australia Post",
+      "status": "estimated",
+      "basis": "Postage Pre-Paid Australia indicium and Australia Post air mail label on the back; no imprint read"
+    },
+    {
+      "label": "Condition",
+      "value": "Orange mail-sorting barcode printed across the lower back"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1089,
+    "front_h": 733,
+    "back": null
+  }
+}

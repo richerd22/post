@@ -1,0 +1,56 @@
+{
+  "id": "P-0042",
+  "received": "2026-11-18",
+  "kind": "postcard",
+  "title": "Grand Theft Auto VI: The Album promo postcard",
+  "alt": "Illustration in purple and orange of a man and a woman leaning on a bullet-marked car at sunset, with palm trees and a city skyline behind them and a Rockstar Games logo in the lower right.",
+  "origin": {
+    "value": "Boston, Massachusetts, US",
+    "status": "estimated",
+    "basis": "Unused card, picked up in person at a Boston record store at the album's listening event (Richard's note, Nov 19)"
+  },
+  "date": {
+    "value": "2026",
+    "status": "estimated",
+    "basis": "Promotional card for Grand Theft Auto VI: The Album, handed out at its November 2026 listening event"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"Grand Theft Auto\", \"VI\", \"The Album\"; Rockstar Games logo on front and back"
+    },
+    {
+      "label": "Format",
+      "value": "Postcard, about 4 x 6 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset, full-color illustration on front; black line art on back"
+    },
+    {
+      "label": "Publisher",
+      "value": "Rockstar Games",
+      "status": "estimated",
+      "basis": "Rockstar Games logo; no publisher imprint printed"
+    },
+    {
+      "label": "Paper",
+      "value": "Coated cardstock, matte front",
+      "status": "estimated",
+      "basis": "Finish in the photo"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 997,
+    "front_h": 619,
+    "back": "back.webp",
+    "back_w": 1320,
+    "back_h": 990
+  }
+}

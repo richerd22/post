@@ -1,0 +1,56 @@
+{
+  "id": "P-0044",
+  "received": "2026-11-21",
+  "kind": "postcard",
+  "title": "Night view of the Cadet Chapel, U.S. Air Force Academy",
+  "alt": "Color photograph of a chapel made of tall pointed aluminum spires lit from below at dusk, with a row of lights along its base and a dark blue sky.",
+  "origin": {
+    "value": "Piedmont Triad Area, North Carolina, US"
+  },
+  "postmark": {
+    "value": "Piedmont Triad Area, NC, 12 Nov 2026"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"S-112 Cadet Chapel at night, U.S. Air Force Academy, Colorado. The Chapel contains sanctuaries for Protestant, Catholic, Jewish services.\""
+    },
+    {
+      "label": "Stamps",
+      "value": "US: two Forever stamps with postal scenes - a carrier at a blue collection box, and carriers loading mail trucks"
+    },
+    {
+      "label": "Cancel",
+      "value": "Machine cancel, wavy lines"
+    },
+    {
+      "label": "Format",
+      "value": "Continental postcard, about 4 x 6 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset, color photograph; \"Made in Italy by Kina Italia, L.E.G.O.\""
+    },
+    {
+      "label": "Publisher",
+      "value": "Sanborn, Ltd., S-112"
+    },
+    {
+      "label": "Paper",
+      "value": "Coated cardstock, glossy front",
+      "status": "estimated",
+      "basis": "Finish in the photo"
+    }
+  ],
+  "via": "Postcrossing",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1175,
+    "front_h": 792,
+    "back": null
+  }
+}

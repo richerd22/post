@@ -1,0 +1,61 @@
+{
+  "id": "P-0047",
+  "received": "2026-11-21",
+  "kind": "postcard",
+  "title": "World Postcard Day 2026 card, illustrated by Oce",
+  "alt": "Tan card with an orange crescent moon, white ribbon-like shapes, and the words WORLD POSTCARD DAY in teal and orange interlocking letters above 2026, with a Seattle postmark and a dog's head pictorial cancel at the top.",
+  "origin": {
+    "value": "Seattle, Washington, US"
+  },
+  "postmark": {
+    "value": "Seattle, WA, 24 Oct 2026"
+  },
+  "date": {
+    "value": "2026",
+    "status": "estimated",
+    "basis": "World Postcard Day 2026 design; mailed on the day"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"Powered by Postcrossing, worldpostcardday.com #worldpostcardday. Illustration by Oce (aka @ohhsayy). License: CC BY-NC-ND 4.0. Not for sale.\""
+    },
+    {
+      "label": "Stamps",
+      "value": "US: 32c Johnny Mercer, American lyricist (1996); 33c Thomas Wolfe (2000)"
+    },
+    {
+      "label": "Cancel",
+      "value": "Pictorial cancel on the front: dog's head, \"Dog Bite Awareness #DogBiteAwareness\", with Seattle WA 980, 24 Oct 2026 PM 4 dater"
+    },
+    {
+      "label": "Format",
+      "value": "Continental postcard, about 4 x 6 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset, color illustration"
+    },
+    {
+      "label": "Publisher",
+      "value": "Postcrossing (World Postcard Day 2026)"
+    },
+    {
+      "label": "Paper",
+      "value": "Textured uncoated cardstock",
+      "status": "estimated",
+      "basis": "Surface in the photo"
+    }
+  ],
+  "via": "Postcrossing",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1174,
+    "front_h": 787,
+    "back": null
+  }
+}
