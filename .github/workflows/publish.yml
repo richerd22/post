@@ -1,0 +1,53 @@
+# Post publisher. Lives in the PUBLIC repo on purpose: standard runners are free
+# in public repositories and do not draw the included compute. Needs the
+# POST_INBOX_READ_KEY secret (read-only deploy key on richerd22/post-inbox).
+# NEVER add a pull_request or pull_request_target trigger to this workflow.
+name: Publish Post
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-post
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out post (this repo, the public site)
+        uses: actions/checkout@v4
+        with:
+          path: post
+
+      - name: Check out post-inbox (private, read-only)
+        uses: actions/checkout@v4
+        with:
+          repository: richerd22/post-inbox
+          ssh-key: ${{ secrets.POST_INBOX_READ_KEY }}
+          path: post-inbox
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pip install --quiet pillow pillow-heif
+
+      - name: Publish approved items
+        working-directory: post-inbox
+        run: python3 tools/publish.py --site ../post
+
+      - name: Commit and push the site
+        working-directory: post
+        run: |
+          git config user.name "Stem (Post publisher)"
+          git config user.email "thirdpolararchie@gmail.com"
+          git add -A
+          if git diff --cached --quiet; then echo "site unchanged"; exit 0; fi
+          ids=$(git diff --cached --name-only | grep -o 'P-[0-9]\{4\}' | sort -u | tr '\n' ' ')
+          git commit -m "publish: ${ids:-rebuild}"
+          git push
