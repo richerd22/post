@@ -77,8 +77,8 @@ def address_block(big=True):
 
 
 def tile(c):
-    origin = c.get("origin", {}).get("value", "")
-    date = c.get("date", {}).get("value", "")
+    origin = as_field(c.get("origin") or {}).get("value", "")
+    date = as_field(c.get("date") or {}).get("value", "")
     meta = ", ".join(x for x in (origin, date) if x)
     if c.get("made"):
         meta = c.get("printed", "")
@@ -151,6 +151,13 @@ def made_section(made):
 </section>"""
 
 
+def as_field(v):
+    """origin/postmark/date may be a {value, status, basis} dict or a plain string.
+    Some queue files store them as a string (P-0044, P-0047, P-0050 postmark);
+    tools/publish.py's queue_page() has the same guard."""
+    return dict(v) if isinstance(v, dict) else {"value": v}
+
+
 def field_row(f):
     est = f.get("status") == "estimated"
     flag = '<span class="est" title="Estimated, not confirmed">est.</span>' if est else ""
@@ -164,7 +171,7 @@ def build_card(c, prev_c, next_c):
     rows = []
     for key, label in (("origin", "Origin"), ("postmark", "Postmark"), ("date", "Date")):
         if c.get(key):
-            f = dict(c[key]); f["label"] = label
+            f = as_field(c[key]); f["label"] = label
             rows.append(field_row(f))
     for f in c.get("catalog", []):
         rows.append(field_row(f))
@@ -206,7 +213,7 @@ def build_card(c, prev_c, next_c):
   </div>
 </article>
 {nav}"""
-    desc = f"{c['id']}: {c.get('title','')}. {c.get('origin',{}).get('value','')}."
+    desc = f"{c['id']}: {c.get('title','')}. {as_field(c.get('origin') or {}).get('value','')}."
     return page(f"{c['id']} - {c.get('title','')} - Post", body, desc=desc, canonical=f"/c/{c['id']}/", depth=2, og_image=f"cards/{d}/front.webp")
 
 
@@ -254,7 +261,7 @@ def main():
                     f.unlink()
                 p.rmdir()
     feed = [{"id": c["id"], "title": c.get("title"), "kind": c.get("kind"), "received": c.get("received"),
-             "origin": c.get("origin", {}).get("value"), "url": f"{SITE}/c/{c['id']}/",
+             "origin": as_field(c.get("origin") or {}).get("value"), "url": f"{SITE}/c/{c['id']}/",
              "image": f"{SITE}/cards/{c['_dir']}/front.webp", "made_here": bool(c.get("made"))} for c in cards]
     (ROOT / "feed.json").write_text(json.dumps(feed, indent=1))
     urls = ["/", "/about/"] + [f"/c/{c['id']}/" for c in cards]
