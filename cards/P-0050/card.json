@@ -1,0 +1,47 @@
+{
+  "id": "P-0050",
+  "received": "2026-12-08",
+  "kind": "postcard",
+  "title": "Photo postcard of the Oval Forum colonnade, Jerash",
+  "alt": "Photograph of a curving row of weathered Roman columns along a paved stone plaza under a cloudy sky, with a large pitted column in the foreground.",
+  "origin": {
+    "value": "New York, NY, US"
+  },
+  "postmark": "New York, NY 100, 2026 (day and month covered by the printed QR code)",
+  "date": {
+    "value": "2026",
+    "status": "estimated",
+    "basis": "Printed-to-order card; postmark year 2026"
+  },
+  "catalog": [
+    {
+      "label": "Stamps",
+      "value": "United States, postcard-rate stamp, sweetgum leaf"
+    },
+    {
+      "label": "Cancel",
+      "value": "Machine cancel, \"NEW YORK NY 100\", with a \"Thinking of You\" pictorial slogan (applied upside down)"
+    },
+    {
+      "label": "Format",
+      "value": "Postcard with white border, divided back"
+    },
+    {
+      "label": "Printing",
+      "value": "Digital print of a sender's own photograph"
+    },
+    {
+      "label": "Publisher",
+      "value": "MyPostcard (print-and-mail service)"
+    }
+  ],
+  "via": "postcrossing",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1017,
+    "front_h": 698,
+    "back": null
+  }
+}

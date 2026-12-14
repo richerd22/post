@@ -1,0 +1,48 @@
+{
+  "id": "P-0049",
+  "received": "2026-12-05",
+  "kind": "ephemera",
+  "title": "USPS city carrier hiring mailer, Boston area",
+  "alt": "Blue card reading \"Join a team that delivers\" with a QR code, a list of current opportunities including city carrier positions starting at $26.36, the United States Postal Service logo, and a photograph of a smiling gray-haired man in a safety vest leaning out of a mail truck window.",
+  "origin": {
+    "value": "United States",
+    "status": "estimated",
+    "basis": "Presorted Marketing Mail permit mailing (USPS Permit No. G-10); no postmark"
+  },
+  "date": {
+    "value": "2026",
+    "status": "estimated",
+    "basis": "©2026 United States Postal Service line on the back; received Dec 2026"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "\"Join a team that delivers\" ... \"We're Now Hiring for Multiple Opportunities in the Boston Area Post Offices!\" ... \"CITY CARRIER Positions - Starting at $26.36\" ... \"OPEN HOUSE - Friday's from 10:00am-1:00pm\""
+    },
+    {
+      "label": "Cancel",
+      "value": "Uncanceled; printed permit indicium \"PRST MKTG ECRWSS, Postage & Fees Paid, USPS, Permit No. G-10\"; addressed to \"Postal Customer\""
+    },
+    {
+      "label": "Format",
+      "value": "Self-mailer card, printed both sides"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset, color; How2Recycle \"Paper Card - Widely Recyclable\" mark; \"USPS NPC\" mark on the address side"
+    },
+    {
+      "label": "Publisher",
+      "value": "United States Postal Service"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": "The second piece of USPS junk mail in the archive. This one is a job ad for the people who deliver it.",
+  "images": {
+    "front": "front.webp",
+    "front_w": 938,
+    "front_h": 594,
+    "back": null
+  }
+}
