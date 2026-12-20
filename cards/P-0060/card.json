@@ -1,0 +1,50 @@
+{
+  "id": "P-0060",
+  "received": "2026-12-16",
+  "kind": "postcard",
+  "title": "Nichols House Museum Seasonal Cheer! events postcard",
+  "alt": "Four color photographs on a dark teal ground - a tall case clock in a hallway, people in winter coats walking under a Mt. Vernon street sign, a tray of brass handbells, and a blue-and-white punch bowl with teacups - with the words Nichols House Museum and Seasonal Cheer!",
+  "origin": {
+    "value": "Boston, Massachusetts, US",
+    "status": "estimated",
+    "basis": "Publisher is the Nichols House Museum, Beacon Hill, Boston (printed on the back); card is unused"
+  },
+  "date": {
+    "value": "2026 holiday season",
+    "status": "estimated",
+    "basis": "No year printed. Received Dec 16, 2026, within the listed Nov 21 - Jan 12 events; the listed dates would also fit the 2025 calendar"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Front: \"Nichols House Museum\", \"Seasonal Cheer!\". Back: \"The Museum is decorated for the season Thanksgiving through New Year's.\", followed by a list of events from November 21 to January 12 (Ring in the Season! with Back Bay Ringers, Candlelight Museum Tours, Eggnog Pre-Party, Beacon Hill Holiday House Tour, Rose Nichols' Birthday Open House) and a QR code"
+    },
+    {
+      "label": "Format",
+      "value": "Postcard, about 4 x 6 in, divided back with the museum's return block, no stamp box",
+      "status": "estimated",
+      "basis": "Proportions in the photo; not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photographs and type on a dark teal ground, both sides"
+    },
+    {
+      "label": "Publisher",
+      "value": "Nichols House Museum, Boston"
+    },
+    {
+      "label": "Condition",
+      "value": "Unused"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": "The bronze archer through the doorway beside the clock has the pose of Diana of the Tower on P-0055.",
+  "images": {
+    "front": "front.webp",
+    "front_w": 1081,
+    "front_h": 688,
+    "back": null
+  }
+}

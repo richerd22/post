@@ -1,0 +1,50 @@
+{
+  "id": "P-0052",
+  "received": "2026-12-15",
+  "kind": "postcard",
+  "title": "Reproduction postcard of the Arcade interior, Providence",
+  "alt": "Hand-colored view down a long skylit shopping arcade with iron balcony railings on two upper levels and shop signs including N. Bowen and M. E. Logan Millinery.",
+  "origin": {
+    "value": "Providence, Rhode Island, US",
+    "status": "estimated",
+    "basis": "Bought unused in Providence (Richard's note); publisher's shop is in the Providence Arcade"
+  },
+  "date": {
+    "value": "Recent reproduction; original card Edwardian era (about 1907-1910)",
+    "status": "estimated",
+    "basis": "Back is printed \"Edwardian era postcard reproduced from the private collection of C. Francis-Barth\" and reproduces the divided-back line \"This space may be used for correspondence after March 1st 1907\""
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Front: \"Interior of Arcade, PROVIDENCE, R.I.\"; shop signs read \"N. BOWEN\", \"Miss HEALEY\", \"M.E. LOGAN MILLINERY\""
+    },
+    {
+      "label": "Format",
+      "value": "Standard postcard, about 3.5 x 5.5 in, divided back",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset reproduction of a hand-colored halftone"
+    },
+    {
+      "label": "Publisher",
+      "value": "Carmen & Ginger Vintage Goods, Providence Arcade (reproduction); original from the collection of C. Francis-Barth"
+    },
+    {
+      "label": "Condition",
+      "value": "Unused"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1399,
+    "front_h": 779,
+    "back": null
+  }
+}

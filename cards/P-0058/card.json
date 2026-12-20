@@ -1,0 +1,52 @@
+{
+  "id": "P-0058",
+  "received": "2026-12-16",
+  "kind": "postcard",
+  "title": "Kinkarakawakami gilded paper panel, Nichols House Museum card",
+  "alt": "Close color photograph of an embossed gold relief of large poppy-like flowers and spiky leaves on a red-orange ground.",
+  "origin": {
+    "value": "Boston, Massachusetts, US",
+    "status": "estimated",
+    "basis": "Publisher is the Nichols House Museum, Beacon Hill, Boston (printed on the back); card is unused"
+  },
+  "date": {
+    "value": "Late 1990s or later",
+    "status": "estimated",
+    "basis": "Back prints the museum's web address"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"Kinkarakawakami (gold-foreign-leather-paper). Japanese, ca. 1885. Layered paper and gilding. Collection of Nichols House Museum.\""
+    },
+    {
+      "label": "Format",
+      "value": "Postcard, about 4 x 6 in; blank back with printed caption, no divider or stamp box",
+      "status": "estimated",
+      "basis": "Proportions in the photo; not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photograph, full bleed (flat print of the relief)"
+    },
+    {
+      "label": "Publisher",
+      "value": "Nichols House Museum, Beacon Hill, Boston (logo and www.nicholshousemuseum.org on the back)"
+    },
+    {
+      "label": "Condition",
+      "value": "Unused"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1138,
+    "front_h": 801,
+    "back": "back.webp",
+    "back_w": 1173,
+    "back_h": 834
+  }
+}

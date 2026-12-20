@@ -1,0 +1,50 @@
+{
+  "id": "P-0051",
+  "received": "2026-12-15",
+  "kind": "postcard",
+  "title": "Reproduction postcard of the Arcade, Providence, two fronts",
+  "alt": "Hand-colored street view of a stone building with a row of tall columns and a pediment, shown twice side by side under a blue sky, with people on the sidewalk and steps.",
+  "origin": {
+    "value": "Providence, Rhode Island, US",
+    "status": "estimated",
+    "basis": "Bought unused in Providence (Richard's note); publisher's shop is in the Providence Arcade"
+  },
+  "date": {
+    "value": "Recent reproduction; original card Edwardian era (about 1907-1910)",
+    "status": "estimated",
+    "basis": "Back is printed \"Edwardian era postcard reproduced from the private collection of C. Francis-Barth\" and reproduces the divided-back line \"This space may be used for correspondence after March 1st 1907\""
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Front: \"The Arcade, Providence, R. I.\" - \"Westminster Street Front\" and \"Weybosset Street Front\"; card number 1243"
+    },
+    {
+      "label": "Format",
+      "value": "Standard postcard, about 3.5 x 5.5 in, divided back",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset reproduction of a hand-colored halftone"
+    },
+    {
+      "label": "Publisher",
+      "value": "Carmen & Ginger Vintage Goods, Providence Arcade (reproduction); original from the collection of C. Francis-Barth"
+    },
+    {
+      "label": "Condition",
+      "value": "Unused"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": "The Arcade (1828) has a columned front on both Westminster and Weybosset Streets; the card shows each.",
+  "images": {
+    "front": "front.webp",
+    "front_w": 1284,
+    "front_h": 759,
+    "back": null
+  }
+}

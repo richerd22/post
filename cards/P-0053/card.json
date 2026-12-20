@@ -1,0 +1,50 @@
+{
+  "id": "P-0053",
+  "received": "2026-12-15",
+  "kind": "postcard",
+  "title": "Greetings from Providence postcard, Lovecraft sites",
+  "alt": "Five color photographs on black: a library with columns, an observatory dome, two clapboard houses, and a carved memorial plaque with a portrait of H. P. Lovecraft, above the script words Greetings from Providence, Rhode Island.",
+  "origin": {
+    "value": "Providence, Rhode Island, US",
+    "status": "estimated",
+    "basis": "Bought unused in Providence (Richard's note)"
+  },
+  "date": {
+    "value": "2020 or later",
+    "status": "estimated",
+    "basis": "\"©2020 Lovecraft Arts & Sciences Council\" printed on the back"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"Clockwise from top: Providence Athenaeum, Ladd Observatory, Stephen Harris House at 135 Benefit St. aka 'The Shunned House,' Samuel B. Mumford House at 65 Prospect St. (H.P. Lovecraft's last residence), and the birthplace marker at 454 Angell St.\" Plaque on the front: \"Howard Phillips Lovecraft, Father of Weird Fiction, and Son of Providence. Born near this spot August 20th, 1890\""
+    },
+    {
+      "label": "Format",
+      "value": "Continental postcard, about 4 x 6 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Offset, color photographs on black"
+    },
+    {
+      "label": "Publisher",
+      "value": "Lovecraft Arts & Sciences Council, ©2020"
+    },
+    {
+      "label": "Condition",
+      "value": "Unused"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1302,
+    "front_h": 831,
+    "back": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "P-0054",
+  "received": "2026-12-16",
+  "kind": "postcard",
+  "title": "Greetings from Bologna, The Communist Town postcard",
+  "alt": "Low-angle photograph of a bronze statue of a bearded nude man holding a trident that flies a red flag, beside a crenellated brick tower, under red and black lettering reading Greetings from Bologna, The Communist Town.",
+  "origin": {
+    "value": "Bologna, Italy"
+  },
+  "date": {
+    "value": "2025 or 2026",
+    "status": "estimated",
+    "basis": "Printed \"© 2025\" credit on the back; mailed November 2026"
+  },
+  "catalog": [
+    {
+      "label": "Artist",
+      "value": "Stefano W. Pasquini (\"© 2025 Stefano W. Pasquini\" printed on the back)"
+    },
+    {
+      "label": "Caption",
+      "value": "Front: \"Greetings from BOLOGNA The Communist Town\". Back heading: \"Cartolina Postale - Carte Postale - Postkarte\""
+    },
+    {
+      "label": "Stamps",
+      "value": "Italy: EUR 0.10, engraved woman's head with a laurel branch (I.P.Z.S. Roma, L. Vangelli); 4800 lire / EUR 2.48 \"Verso il Duemila\", a robot hand and a human hand reaching toward each other (I.P.Z.S. Roma 1999, E. Manera)"
+    },
+    {
+      "label": "Cancel",
+      "value": "Machine cancel with wavy lines across both stamps; dater partly legible (\"09.11.2...\"). Rubber date stamp on the back reads \"-8 NOE. 2026\""
+    },
+    {
+      "label": "Format",
+      "value": "Postcard, about 4 x 6 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo; not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photograph with display lettering"
+    },
+    {
+      "label": "Extras on the back",
+      "value": "Oval sticker: photograph of a carved stone face with the words \"OBSOLETE\" and \"SHIT\""
+    },
+    {
+      "label": "Condition",
+      "value": "Rows of small orange and grey printed marks down the right side of the front; scuffed band with orange marks across the middle; worn upper-right corner"
+    },
+    {
+      "label": "Language",
+      "value": "English front; Italian, French and German heading on the back"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 853,
+    "front_h": 1224,
+    "back": null
+  }
+}

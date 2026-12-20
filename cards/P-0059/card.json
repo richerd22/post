@@ -1,0 +1,52 @@
+{
+  "id": "P-0059",
+  "received": "2026-12-16",
+  "kind": "postcard",
+  "title": "Rose Nichols' bedroom postcard",
+  "alt": "Color photograph of a bedroom with teal walls, a four-poster bed under an embroidered yellow canopy, a hexagon-patch quilt, a carved chest at the foot and a white mantel with a fireplace.",
+  "origin": {
+    "value": "Boston, Massachusetts, US",
+    "status": "estimated",
+    "basis": "Publisher is the Nichols House Museum, Beacon Hill, Boston (printed on the back); card is unused"
+  },
+  "date": {
+    "value": "Late 1990s or later",
+    "status": "estimated",
+    "basis": "Back prints the museum's web address"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"A View of Rose Nichols' Bedroom\""
+    },
+    {
+      "label": "Format",
+      "value": "Postcard, about 4 x 6 in, divided back, no stamp box",
+      "status": "estimated",
+      "basis": "Proportions in the photo; not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photograph, full bleed"
+    },
+    {
+      "label": "Publisher",
+      "value": "Nichols House Museum, Beacon Hill, Boston (italic imprint with http://www.nicholshousemuseum.org)"
+    },
+    {
+      "label": "Condition",
+      "value": "Unused"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1180,
+    "front_h": 815,
+    "back": "back.webp",
+    "back_w": 1172,
+    "back_h": 827
+  }
+}

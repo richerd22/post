@@ -1,0 +1,56 @@
+{
+  "id": "P-0055",
+  "received": "2026-12-16",
+  "kind": "postcard",
+  "title": "Saint-Gaudens, Diana of the Tower, Nichols House Museum card",
+  "alt": "Photograph of a dark bronze statuette of a nude woman drawing a bow, balanced on one foot on a ball atop a stepped square base, against a grey backdrop.",
+  "origin": {
+    "value": "Boston, Massachusetts, US",
+    "status": "estimated",
+    "basis": "Publisher is the Nichols House Museum, Beacon Hill, Boston (printed on the back); card is unused"
+  },
+  "date": {
+    "value": "Late 1990s or later",
+    "status": "estimated",
+    "basis": "Back prints the museum's web address"
+  },
+  "catalog": [
+    {
+      "label": "Artist",
+      "value": "Augustus Saint-Gaudens"
+    },
+    {
+      "label": "Work",
+      "value": "Diana of the Tower, American, 1894, bronze; Collection of Nichols House Museum (as printed on the back)"
+    },
+    {
+      "label": "Format",
+      "value": "Postcard, about 4 x 6 in, portrait; blank back with printed caption, no divider or stamp box",
+      "status": "estimated",
+      "basis": "Proportions in the photo; not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photograph, full bleed"
+    },
+    {
+      "label": "Publisher",
+      "value": "Nichols House Museum, Beacon Hill, Boston (logo and www.nicholshousemuseum.org on the back)"
+    },
+    {
+      "label": "Condition",
+      "value": "Unused"
+    }
+  ],
+  "via": "direct",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 884,
+    "front_h": 1260,
+    "back": "back.webp",
+    "back_w": 1159,
+    "back_h": 811
+  }
+}
