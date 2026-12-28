@@ -1,0 +1,45 @@
+{
+  "id": "P-0062",
+  "received": "2026-12-24",
+  "kind": "postcard",
+  "title": "NOMOO postcard, Berlin TV tower with ice cream scoop",
+  "alt": "Photograph of the Berlin television tower above the city with a yellow scoop of ice cream in place of its sphere, and the word NOMOO in white at the bottom.",
+  "origin": {
+    "value": "Germany",
+    "status": "estimated",
+    "basis": "Berlin subject and German brand; back not scanned"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Front: \"NOMOO\""
+    },
+    {
+      "label": "Publisher",
+      "value": "NOMOO, vegan ice cream brand, Cologne, Germany",
+      "status": "estimated",
+      "basis": "Name on the front; back not scanned"
+    },
+    {
+      "label": "Format",
+      "value": "Vertical postcard; size not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photograph with an edited-in ice cream scoop"
+    },
+    {
+      "label": "Condition",
+      "value": "Column of orange printed marks down the left side of the front; light scuffs in the sky; worn corners"
+    }
+  ],
+  "via": null,
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1001,
+    "front_h": 1428,
+    "back": null
+  }
+}

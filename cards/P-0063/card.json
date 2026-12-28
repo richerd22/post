@@ -1,0 +1,44 @@
+{
+  "id": "P-0063",
+  "received": "2026-12-24",
+  "kind": "ephemera",
+  "title": "K1N team holiday card, High Octane Music",
+  "alt": "Black card with a white crest between a dragon and a lion, three cut-out photographs of men with name labels, a QR code, and the words Happy Holidays and a Happy New Year.",
+  "origin": {
+    "value": "Boston, Massachusetts, US",
+    "status": "estimated",
+    "basis": "K1N is a Boston-based artist; back not scanned"
+  },
+  "date": {
+    "value": "2026",
+    "status": "estimated",
+    "basis": "Holiday card received December 2026"
+  },
+  "catalog": [
+    {
+      "label": "Artist",
+      "value": "K1N, bass music producer"
+    },
+    {
+      "label": "Caption",
+      "value": "\"HAPPY HOLIDAYS & A HAPPY NEW YEAR\"; \"to: the kin / from: the K1N team\"; banner \"HIGH OCTANE MUSIC\"; beside the QR code, \"stream chaos\""
+    },
+    {
+      "label": "Format",
+      "value": "Horizontal card; size not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color, white border; three cut-out photographs on black"
+    }
+  ],
+  "via": null,
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1482,
+    "front_h": 1033,
+    "back": null
+  }
+}
