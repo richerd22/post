@@ -1,0 +1,56 @@
+{
+  "id": "P-0066",
+  "received": "2026-12-29",
+  "kind": "postcard",
+  "title": "Suzhou postcard, Gate of the Orient at night",
+  "alt": "Night photograph of a blue-lit skyscraper shaped like an arch beside water, with an orange-lit boardwalk running toward it and the word Su Zhou in Chinese and English at upper right.",
+  "origin": {
+    "value": "Jinan, China",
+    "status": "estimated",
+    "basis": "Hand cancels partly legible"
+  },
+  "postmark": {
+    "value": "Jinan (...南, 山大路), 11 Nov 2026",
+    "status": "estimated",
+    "basis": "Two hand cancels, both partly covered by stamps and writing; the first character of the city is hidden and the year digits are worn"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Front and back: \"苏州 SU ZHOU\""
+    },
+    {
+      "label": "Stamps",
+      "value": "China, all issued 2017: 1.50 yuan, Ming silk kesi roundel with phoenix and peony; 1.20 yuan, Neolithic jade phoenix; 1.20 yuan, Zhang Qian's journey west; 1.20 yuan, Zhu Bajie from Journey to the West"
+    },
+    {
+      "label": "Cancel",
+      "value": "Two round hand cancels in black; blue airmail handstamp"
+    },
+    {
+      "label": "Format",
+      "value": "Vertical postcard, longer than standard; size not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photograph, no border"
+    },
+    {
+      "label": "Condition",
+      "value": "Worn corners; one stamp has a folded corner"
+    },
+    {
+      "label": "Language",
+      "value": "English and Chinese"
+    }
+  ],
+  "via": "Postcrossing",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 825,
+    "front_h": 1504,
+    "back": null
+  }
+}

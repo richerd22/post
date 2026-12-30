@@ -1,0 +1,65 @@
+{
+  "id": "P-0065",
+  "received": "2026-12-29",
+  "kind": "postcard",
+  "title": "Aerial postcard of central Minsk at night",
+  "alt": "Aerial photograph of a city at dusk under a dark blue sky, with lit streets, a twin-towered white church in the lower center, and a wide avenue running to the horizon at right.",
+  "origin": {
+    "value": "Barysaw, Belarus",
+    "status": "estimated",
+    "basis": "Hand cancel partly legible"
+  },
+  "postmark": {
+    "value": "Barysaw (№ 4 г. Бары...), 12 Nov 2026",
+    "status": "estimated",
+    "basis": "Hand cancel partly covered by writing; the city name is cut off and the second digit of the day is faint"
+  },
+  "date": {
+    "value": "2014"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Front: \"MINSK\" in dark lettering at lower center",
+      "status": "estimated",
+      "basis": "Only \"NSK\" shows in the photo"
+    },
+    {
+      "label": "Stamps",
+      "value": "Belarus: N rate, 75th anniversary of the National Art Museum (2014), with attached label showing a Chinese vase, Qianlong period (1736-1796)"
+    },
+    {
+      "label": "Cancel",
+      "value": "Round hand cancel in blue"
+    },
+    {
+      "label": "Format",
+      "value": "Horizontal postcard; size not measured"
+    },
+    {
+      "label": "Printing",
+      "value": "Color photograph, white border"
+    },
+    {
+      "label": "Publisher",
+      "value": "ARTREPUBLIC.BY, 2014"
+    },
+    {
+      "label": "Condition",
+      "value": "Faint barcode marks in the sky on the front; worn corners"
+    },
+    {
+      "label": "Language",
+      "value": "English, with Russian and Belarusian printing"
+    }
+  ],
+  "via": "Postcrossing",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 1107,
+    "front_h": 735,
+    "back": null
+  }
+}

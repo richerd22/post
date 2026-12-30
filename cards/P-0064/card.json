@@ -1,0 +1,63 @@
+{
+  "id": "P-0064",
+  "received": "2026-12-28",
+  "kind": "postcard",
+  "title": "World Postcard Day 2023 card, fox mail carrier",
+  "alt": "Illustration of a fox in a blue mail carrier's uniform and a cat in a purple dress on a brick street, beside a red mailbox with postcards flying out of it, while a frog in a jacket reaches up with a card. Two posters on the wall read World Postcard Day.",
+  "origin": {
+    "value": "Leningrad Oblast, Russia",
+    "status": "estimated",
+    "basis": "Hand cancel partly legible"
+  },
+  "postmark": {
+    "value": "Kommunar (...мунар 188320 Лен...), 2026",
+    "status": "estimated",
+    "basis": "Hand cancel partly covered by the stamps; 188320 is a Kommunar postcode, and only the last digit of the year shows"
+  },
+  "date": {
+    "value": "2023",
+    "status": "estimated",
+    "basis": "The posters in the drawing carry an October 1, 2023 postmark; mailed in 2026"
+  },
+  "catalog": [
+    {
+      "label": "Caption",
+      "value": "Back: \"World Postcard Day - October 1, 202[3], www.worldpostcardday.com, #worldpostcardday\"; the last digit is under a stamp"
+    },
+    {
+      "label": "Stamps",
+      "value": "Russia: 60 rubles, stained glass in the Rossiya insurance company building, St. Petersburg, 1905-1907 (2026); 50 rubles, electric bus (2026); 30 rubles, Dzhambul lilac (2018)"
+    },
+    {
+      "label": "Cancel",
+      "value": "Round hand cancel in blue"
+    },
+    {
+      "label": "Format",
+      "value": "Continental postcard, about 4 x 6 in",
+      "status": "estimated",
+      "basis": "Proportions in the photo"
+    },
+    {
+      "label": "Printing",
+      "value": "Color illustration, white edge"
+    },
+    {
+      "label": "Condition",
+      "value": "Worn corners; paper lifted in two spots on the back"
+    },
+    {
+      "label": "Language",
+      "value": "English, with Russian stamps and cancel"
+    }
+  ],
+  "via": "Postcrossing",
+  "sender_note": null,
+  "tpa_note": null,
+  "images": {
+    "front": "front.webp",
+    "front_w": 559,
+    "front_h": 823,
+    "back": null
+  }
+}
